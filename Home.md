@@ -1,0 +1,1 @@
+Bienvenidos a la wiki del proyecto "Most Wanted" del Equipo 3 de Duckietown Chile, conformado por Diego García, Robert Miller y Maximiliano Rojas, y por nuestro tutor, Felipe San Martín. Acá iremos publicando nuestras bitácoras semanales con el objetivo de tener un registro de todo el proceso que implica llevar a cabo este proyecto.
