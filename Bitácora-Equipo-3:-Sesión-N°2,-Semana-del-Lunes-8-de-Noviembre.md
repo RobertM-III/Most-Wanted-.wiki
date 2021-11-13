@@ -3,7 +3,7 @@ Esta productiva semana partió con nuestra reunión con Felipe, en la cual mostr
 Recordemos las fases del proyecto:
 
 1. _Crear la base de datos_
-2. _Realizar la aumentación de imagenes _
+2. _Realizar la aumentación de imagenes_
 3. _Enseñarle al programa con machine learning (YOLO)_
 
 El desafío que tuvimos esta semana fue la de **concluir con la base de datos**, y **avanzar con la aumentación de imagenes**, para ello seleccionamos los fondos que vamos a ocupar (~400 fondos) para la aumentación, escribimos la transformación a la que se van a someter las imagenes y avanzamos tanto en el código para juntar los patitos con los fondos, como en el código para la aumentación misma.
