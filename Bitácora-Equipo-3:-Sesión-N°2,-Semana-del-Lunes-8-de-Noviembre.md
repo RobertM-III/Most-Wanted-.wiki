@@ -9,8 +9,8 @@ Recordemos las fases del proyecto:
 El desafío que tuvimos esta semana fue la de **concluir con la base de datos**, y **avanzar con la aumentación de imagenes**, para ello seleccionamos los fondos que vamos a ocupar (~400 fondos) para la aumentación, escribimos la transformación a la que se van a someter las imagenes y avanzamos tanto en el código para juntar los patitos con los fondos, como en el código para la aumentación misma. La forma en que nos destribuimos las responsabilidades fue la siguete:
 
 * Diego: redacción de código y finiquito a la base de datos
-* Max: aumentación de imagenes 
-* Robert: aumentación de imagenes
+* Max: aumentación de imagenes  y redacción de código
+* Robert: aumentación de imagenes y redacción de la tranformación 
 
 (Todo progreso esta registrado en el github del equipo (Most-Wanted))
 
